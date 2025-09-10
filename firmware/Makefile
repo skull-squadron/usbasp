@@ -6,10 +6,11 @@
 
 # TARGET=atmega8    HFUSE=0xc9  LFUSE=0xef
 # TARGET=atmega48   HFUSE=0xdd  LFUSE=0xff
+# TARGET=atmega88   HFUSE=0xdd  LFUSE=0xff
 # TARGET=at90s2313
-TARGET=atmega48
-HFUSE=0xdd
-LFUSE=0xff
+TARGET=atmega8
+HFUSE=0xc9
+LFUSE=0xef
 
 
 # ISP=bsd      PORT=/dev/parport0
